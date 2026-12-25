@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     ],
   },
   icons: {
-    icon: [{ url: "/logo.jpg", sizes: "1024x1024", type: "image/jpeg" }],
-    apple: [{ url: "/logo.jpg", sizes: "1024x1024", type: "image/jpeg" }],
+    icon: ["/icon.jpg"],
+    apple: ["/icon.jpg"],
   },
 };
 
