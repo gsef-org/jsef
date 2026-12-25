@@ -44,7 +44,7 @@ export default function Navbar() {
               </Link>
             ))}
             <Link
-              href="https://github.com/orgs/jsef"
+              href="https://github.com/gsef-org/.github/issues"
               target="_blank"
               rel="noopener noreferrer"
               className="ml-3"
@@ -77,7 +77,7 @@ export default function Navbar() {
               </Link>
             ))}
             <Link
-              href="https://github.com/orgs/jsef"
+              href="https://github.com/gsef-org/.github/issues"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 flex items-center gap-2 px-3 py-2.5 rounded-lg text-sm font-medium text-[#FAFAFA] hover:bg-[#111114] transition-colors"
