@@ -30,7 +30,7 @@ export default function Hero() {
                 <span className="icon icon--accent"><GitBranch /></span>
                 メンバーに応募する（GitHub）
               </Link>
-              <Link href="https://ryopc.org" target="_blank" rel="noopener noreferrer" className="btn btn--secondary flex items-center justify-center gap-2 w-full sm:w-auto">
+              <Link href="https://gsef.ryopc.org" target="_blank" rel="noopener noreferrer" className="btn btn--secondary flex items-center justify-center gap-2 w-full sm:w-auto">
                 <span className="icon"><GitBranch /></span>
                 GSEF グローバル本部を見る
               </Link>
