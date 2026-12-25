@@ -12,6 +12,18 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ja_JP",
     siteName: "JSEF",
+    images: [
+      {
+        url: "/logo.jpg",
+        width: 1024,
+        height: 1024,
+        alt: "JSEF ロゴ",
+      },
+    ],
+  },
+  icons: {
+    icon: [{ url: "/logo.jpg", sizes: "1024x1024", type: "image/jpeg" }],
+    apple: [{ url: "/logo.jpg", sizes: "1024x1024", type: "image/jpeg" }],
   },
 };
 

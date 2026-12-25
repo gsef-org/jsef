@@ -9,9 +9,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-10">
           <div>
             <div className="flex items-center gap-2.5 mb-4">
-              <div className="w-7 h-7 rounded-lg flex items-center justify-center border border-[rgba(255,255,255,0.08)] bg-[#111114]">
-                <span className="text-[9px] font-bold tracking-tighter text-[#FAFAFA]">J</span>
-              </div>
+              <img
+                src="/logo.jpg"
+                alt="JSEF ロゴ"
+                className="h-8 w-8 rounded-md"
+              />
               <span className="text-lg font-bold text-[#FAFAFA] tracking-tight">JSEF</span>
             </div>
             <p className="text-[#A1A1AA] text-sm leading-relaxed max-w-xs">
