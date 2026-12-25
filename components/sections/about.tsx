@@ -35,16 +35,16 @@ const items = [
 
 export default function About() {
   return (
-    <section id="about" className="pt-24 pb-32 bg-[#070b14]/50">
+    <section id="about" className="pt-24 pb-32 border-y border-[rgba(255,255,255,0.08)]">
       <div className="mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#f8fafc] mb-3">
-            About<span className="text-[#06b6d4]"> JSEF</span>
+          <h2 className="text-3xl md:text-4xl font-bold text-[#FAFAFA] mb-3 tracking-tight">
+            About<span className="text-[#10B981]"> JSEF</span>
           </h2>
-          <p className="text-xl text-[#06b6d4]/90 font-medium tracking-tight uppercase">
+          <p className="text-xl text-[#10B981]/90 font-medium tracking-tight uppercase">
             私たちについて / About JSEF
           </p>
-          <p className="mt-4 text-[#94a3b8] max-w-2xl mx-auto leading-relaxed">
+          <p className="mt-4 text-[#A1A1AA] max-w-2xl mx-auto leading-relaxed">
             JSEF は、グローバル本部 GSEF の傘下・日本地域連盟として活動する学生主体の技術連盟です。
           </p>
         </div>
@@ -55,18 +55,18 @@ export default function About() {
             return (
               <div
                 key={item.title}
-                className="rounded-xl border border-[#06b6d4]/15 bg-[#090d16]/60 p-6 hover:border-[#06b6d4]/50 transition-all"
+                className="rounded-xl border border-[rgba(255,255,255,0.08)] bg-[#111114] p-6 hover:border-[rgba(255,255,255,0.15)] transition-colors"
               >
-                <div className="w-10 h-10 rounded-lg bg-[#06b6d4]/10 flex items-center justify-center text-[#06b6d4] mb-4">
+                <div className="w-10 h-10 rounded-lg flex items-center justify-center text-[#10B981] mb-4 border border-[rgba(16,185,129,0.15)] bg-[rgba(16,185,129,0.05)]">
                   <Icon className="w-5 h-5" />
                 </div>
-                <h3 className="text-lg font-bold text-[#f8fafc] mb-2">
+                <h3 className="text-lg font-bold text-[#FAFAFA] mb-2 tracking-tight">
                   {item.title}
                 </h3>
-                <span className="text-xs text-[#06b6d4]/80 uppercase tracking-wider font-medium block mb-3">
+                <span className="text-xs text-[#10B981]/80 uppercase tracking-wider font-medium block mb-3">
                   {item.en}
                 </span>
-                <p className="text-[#94a3b8] text-sm leading-relaxed">
+                <p className="text-[#A1A1AA] text-sm leading-relaxed">
                   {item.body}
                 </p>
               </div>
