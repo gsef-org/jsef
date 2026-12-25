@@ -21,14 +21,14 @@ export default function Navbar() {
       <a className="skip-link" href="#top">
         コンテンツへスキップ
       </a>
-      <nav className="fixed top-0 left-0 right-0 z-50 border-b border-[rgba(255,255,255,0.08)] bg-[#09090B]">
+      <nav className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-base">
         <div className="mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-[72px]">
             <Link href="/" className="flex items-center gap-3 group">
               <img src="/logo.jpg" alt="JSEF ロゴ" className="h-9 w-9 rounded-md block" />
               <div className="text-left">
-                <span className="text-xl font-bold text-[#FAFAFA] tracking-tight">JSEF</span>
-                <span className="text-[10px] text-[#71717A]">Japan Student Engineers Federation</span>
+                <span className="text-xl font-bold text-primary tracking-tight">JSEF</span>
+                <span className="text-[10px] text-muted">Japan Student Engineers Federation</span>
               </div>
             </Link>
 
@@ -37,10 +37,10 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="flex items-center gap-1.5 px-3 py-2 rounded-md text-sm font-medium text-[#A1A1AA] hover:text-[#10B981] transition-colors group"
+                  className="flex items-center gap-1.5 px-3 py-2 rounded-md text-sm font-medium text-muted hover:text-accent transition-colors group"
                 >
                   <span className="uppercase-reset">{link.label}</span>
-                  <span className="text-[#71717A]/80 uppercase-reset">{link.en}</span>
+                  <span className="text-muted/80 uppercase-reset">{link.en}</span>
                 </Link>
               ))}
               <Link
@@ -65,23 +65,23 @@ export default function Navbar() {
         </div>
 
         {open && (
-          <div className="md:hidden border-t border-[rgba(255,255,255,0.08)] bg-[#09090B] px-4 pb-6">
+          <div className="md:hidden border-t border-border bg-base px-4 pb-6">
             <div className="flex flex-col gap-1">
               {links.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="flex items-center gap-2 px-3 py-2.5 rounded-md text-sm font-medium text-[#A1A1AA] hover:bg-[#111114] hover:text-[#10B981] transition-colors"
+                  className="flex items-center gap-2 px-3 py-2.5 rounded-md text-sm font-medium text-muted hover:bg-surface hover:text-accent transition-colors"
                 >
-                  {link.label} <span className="ml-auto text-[#71717A]/70">{link.en}</span>
+                  {link.label} <span className="ml-auto text-muted/70">{link.en}</span>
                 </Link>
               ))}
               <Link
                 href="https://github.com/gsef-org/.github/issues"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 flex items-center gap-2 px-3 py-2.5 rounded-md text-sm font-medium text-[#FAFAFA] hover:bg-[#111114] transition-colors"
+                className="mt-3 flex items-center gap-2 px-3 py-2.5 rounded-md text-sm font-medium text-primary hover:bg-surface transition-colors"
               >
                 <span className="icon icon--accent"><GitBranch /></span> 入会申請（GitHub）
               </Link>

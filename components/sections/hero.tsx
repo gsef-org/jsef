@@ -10,15 +10,14 @@ export default function Hero() {
         <div className="grid-12 items-start">
           <div className="lg:col-span-7">
             <div className="flex items-center gap-2 mb-6">
-              <span className="font-mono text-[20px] font-bold text-[#10B981]">&gt;_</span>
-              <span className="text-xs font-medium text-[#10B981]/80 uppercase-reset tracking-wider">
+              <span className="font-mono text-[20px] font-bold text-accent">&gt;_</span>
+              <span className="text-xs font-medium text-accent/80 uppercase-reset tracking-wider">
                 jsef — japan chapter
               </span>
             </div>
 
             <h1 className="h1 mb-6 measure">
-              年齢や肩書きを越え、<br />
-              <span className="text-[#10B981]">日本の学生エンジニアが世界とつながる場所。</span>
+              年齢や肩書きを越え、<span className="text-accent">日本の学生エンジニアが世界とつながる場所。</span>
             </h1>
 
             <p className="lead mb-10">

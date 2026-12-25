@@ -38,11 +38,11 @@ export default function Activities() {
           学生主体の技術連盟として、OSS 開発からハッカソン、グローバル連携まで多様な活動を展開しています。
         </p>
 
-        <div className="space-y-12">
+        <div className="space-y-10">
           {activities.map((activity, i) => (
             <div
               key={activity.title}
-              className="grid-12 items-baseline border-b border-[rgba(255,255,255,0.06)] pb-12 last:border-0 last:pb-0"
+              className={`grid-12 items-baseline border-b border-[rgba(255,255,255,0.06)] ${i === 1 ? 'pb-16 pt-6' : 'pb-12'} last:border-0 last:pb-0`}
             >
               <div className="lg:col-span-3 text-right lg:text-left">
                 <span className="font-mono text-xs text-[#71717A] uppercase-reset tracking-wider">
@@ -51,7 +51,7 @@ export default function Activities() {
               </div>
               <div className="lg:col-span-4 lg:col-start-4">
                 <h3 className="h3 mb-2">{activity.title}</h3>
-                <span className="text-xs text-[#10B981]/80 uppercase-reset tracking-wider block mb-3">
+                <span className="text-xs text-accent/80 uppercase-reset tracking-wider block mb-3">
                   {activity.en}
                 </span>
                 <p className="body">{activity.body}</p>

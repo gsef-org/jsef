@@ -7,7 +7,7 @@ export default function About() {
         <div className="grid-12 items-start">
           <div className="lg:col-span-7">
             <h2 className="h2 mb-4 measure">
-              About<span className="text-[#10B981]"> JSEF</span>
+              About<span className="text-accent"> JSEF</span>
             </h2>
             <p className="lead mb-10">
               私たちは、グローバル本部 GSEF の傘下・日本地域連盟として活動する学生主体の技術連盟です。
@@ -30,7 +30,7 @@ export default function About() {
                     JSEF（日本連盟）は、日本国内の学生エンジニア・クリエイターの活動拠点です。日本語での勉強会・プロジェクト推進と、世界基準の OSS 開発への橋渡しを担います。
                   </p>
                   <p className="body">
-                    運営協力インフラとして、<a href="https://ryopc.org" target="_blank" rel="noopener noreferrer" className="text-[#10B981] hover:underline">ryopc.org</a> が技術・ドメイン支援を提供しています。
+                    運営協力インフラとして、                    <a href="https://ryopc.org" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">ryopc.org</a> が技術・ドメイン支援を提供しています。
                   </p>
                 </div>
               </div>

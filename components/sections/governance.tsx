@@ -42,22 +42,22 @@ export default function Governance() {
   return (
     <section id="governance" className="section">
       <div className="wrap">
-        <h2 className="h2 mb-4 measure">
-          ガバナンス<span className="text-[#10B981]"> / Governance</span>
-        </h2>
+            <h2 className="h2 mb-4 measure">
+              ガバナンス<span className="text-accent"> / Governance</span>
+            </h2>
         <p className="lead mb-12 measure">
           JSEF / GSEF 共通の先進的なガバナンスルール。学生主体・透明性・チェックアンドバランスを重視しています。
         </p>
 
         <div className="space-y-10">
           {rules.map((rule) => (
-            <div key={rule.number} className="border-l border-[rgba(16,185,129,0.2)] pl-6 py-6">
+            <div key={rule.number} className="border-l border-accent pl-6 py-6">
               <div className="flex items-baseline gap-3 mb-2">
-                <span className="font-mono text-[14px] font-bold text-[#10B981] uppercase-reset">
+                <span className="font-mono text-[14px] font-bold text-accent uppercase-reset">
                   {rule.number}
                 </span>
                 <h3 className="h3">{rule.title}</h3>
-                <span className="ml-auto text-[11px] text-[#71717A] uppercase-reset tracking-wider">
+                <span className="ml-auto text-[11px] text-muted uppercase-reset tracking-wider">
                   {rule.en}
                 </span>
               </div>

@@ -30,7 +30,7 @@ export default function FAQ() {
     <section id="faq" className="section border-y border-[rgba(255,255,255,0.08)]">
       <div className="wrap">
         <h2 className="h2 mb-4 measure">
-          よくある質問<span className="text-[#10B981]"> / FAQ</span>
+          よくある質問<span className="text-accent"> / FAQ</span>
         </h2>
         <p className="lead mb-10 measure">
           入会や会員制度について、よくあるご質問をまとめました。
@@ -40,43 +40,43 @@ export default function FAQ() {
           {faqs.map((faq, i) => {
             const isOpen = openIndex === i;
             return (
-              <div
-                key={i}
-                className="border border-[rgba(255,255,255,0.06)] bg-[#111114]/50 rounded-md overflow-hidden"
-              >
-                <button
-                  onClick={() => setOpenIndex(isOpen ? null : i)}
-                  aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between px-6 py-5 text-left hover:bg-[#18181B] transition-colors focus:outline-none"
+                <div
+                  key={i}
+                  className="border border-border bg-surface/50 rounded-md overflow-hidden"
                 >
-                  <div className="flex items-center gap-3 flex-1">
-                    <span className="font-mono text-sm font-bold text-[#FAFAFA]">
-                      Q{i + 1}
-                    </span>
-                    <span className="text-[#A1A1AA] text-sm leading-relaxed uppercase-reset">
-                      {faq.q}
-                    </span>
-                  </div>
-                  <span
-                    className={`flex items-center justify-center w-5 h-5 rounded-md border border-[rgba(255,255,255,0.08)] text-xs font-mono transition-transform duration-200 ${
-                      isOpen
-                        ? "bg-[#10B981] text-[#09090B] border-transparent rotate-90"
-                        : "text-[#71717A]"
-                    }`}
+                  <button
+                    onClick={() => setOpenIndex(isOpen ? null : i)}
+                    aria-expanded={isOpen}
+                    className="flex w-full items-center justify-between px-6 py-5 text-left hover:bg-surface-hover transition-colors focus:outline-none"
                   >
-                    +
-                  </span>
-                </button>
-                {isOpen && (
-                  <div className="px-6 pb-5 border-t border-[rgba(255,255,255,0.06)] bg-[#09090B]">
-                    <p className="text-[#A1A1AA] text-sm leading-relaxed uppercase-reset">
-                      <span className="font-semibold text-[#10B981] mr-2">
-                        A.
+                    <div className="flex items-center gap-3 flex-1">
+                      <span className="font-mono text-sm font-bold text-primary">
+                        Q{i + 1}
                       </span>
-                      {faq.a}
-                    </p>
-                  </div>
-                )}
+                      <span className="text-secondary text-sm leading-relaxed uppercase-reset">
+                        {faq.q}
+                      </span>
+                    </div>
+                    <span
+                      className={`flex items-center justify-center w-5 h-5 rounded-md border border-border text-xs font-mono transition-transform duration-200 ${
+                        isOpen
+                          ? "bg-accent text-[#09090B] border-transparent rotate-90"
+                          : "text-muted"
+                      }`}
+                    >
+                      +
+                    </span>
+                  </button>
+                  {isOpen && (
+                    <div className="px-6 pb-5 border-t border-border bg-base">
+                      <p className="text-secondary text-sm leading-relaxed uppercase-reset">
+                        <span className="font-semibold text-accent mr-2">
+                          A.
+                        </span>
+                        {faq.a}
+                      </p>
+                    </div>
+                  )}
               </div>
             );
           })}
