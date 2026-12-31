@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Menu, GitBranch } from "lucide-react";
 
@@ -26,7 +27,7 @@ export default function Navbar() {
         <div className="mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-[72px]">
             <Link href="/" className="flex items-center gap-3 group">
-              <img src="/logo.jpg" alt="JSEF ロゴ" className="h-9 w-9 rounded-md block" />
+              <Image src="/logo.jpg" alt="JSEF ロゴ" width={36} height={36} className="h-9 w-9 rounded-md block" />
               <div className="text-left">
                 <span className="text-xl font-bold text-primary tracking-tight">JSEF</span>
                 <span className="text-[10px] text-muted">Japan Student Engineers Federation</span>

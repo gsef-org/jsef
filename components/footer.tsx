@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Mail } from "lucide-react";
 
 export default function Footer() {
@@ -9,7 +10,7 @@ export default function Footer() {
         <div className="grid-12 items-start">
           <div className="lg:col-span-6">
             <div className="flex items-center gap-3 mb-6">
-              <img src="/logo.jpg" alt="JSEF ロゴ" className="h-8 w-8 rounded-md block" />
+              <Image src="/logo.jpg" alt="JSEF ロゴ" width={32} height={32} className="h-8 w-8 rounded-md block" />
               <span className="text-lg font-bold text-primary tracking-tight">JSEF</span>
             </div>
             <p className="body text-secondary measure">
