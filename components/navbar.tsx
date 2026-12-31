@@ -11,6 +11,7 @@ const links = [
   { href: "#membership", label: "会員制度", en: "Membership" },
   { href: "#governance", label: "ガバナンス", en: "Governance" },
   { href: "#faq", label: "よくある質問", en: "FAQ" },
+  { href: "/new-year", label: "謹賀新年", en: "New Year" },
 ];
 
 export default function Navbar() {
